@@ -14,7 +14,7 @@ Currently working with **Node.js, NestJS, React, and Python**, designing APIs, p
 ## 🚀 Tech Stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,angular,python,postgres,mysql,aws,git" />
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,react,python,postgres,mysql,aws,git,docker" />
 </p>
 
 ---
