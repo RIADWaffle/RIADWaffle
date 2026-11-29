@@ -1,4 +1,4 @@
-# Roberto Jiménez
+# Roberto Jimenez
 ### Software Engineer · Backend Engineering · AI Integration
 
 <p align="center">
